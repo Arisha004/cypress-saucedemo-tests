@@ -1,0 +1,16 @@
+{
+  "name": "cypress-ass",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+  "cypress:open": "npx cypress open",
+  "cypress:run": "npx cypress run"
+},
+
+  "author": "arisha",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
