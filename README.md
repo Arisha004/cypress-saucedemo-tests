@@ -173,6 +173,6 @@ beforeEach(() => {
 
 ---
 
-## Author
+## Made by
 
 **Arisha Mumtaz**
