@@ -15,9 +15,8 @@ The goal of this project is to automate key workflows on the SauceDemo web appli
 
 ---
 
-## Learning Objectives
 
-Through this project, you will learn:
+Through this project, I learned:
 - Cypress framework basics  
 - Implementing the Page Object Model (POM) structure  
 - Using reusable test steps via **Custom Commands**  
